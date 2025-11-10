@@ -70,3 +70,9 @@ print("\n-------------------")
 words = ['hen','man','vs code','coursera','english','car']
 words.sort(reverse=False)
 print(words)
+print("\n-------------------\n\n")
+
+#ex 3
+#program 1
+
+
